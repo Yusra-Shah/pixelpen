@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1260" viewBox="0 0 2500 1260"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B675F"/></marker></defs><rect width="100%" height="100%" fill="#FBFAF7"/>
+<text x="40.0" y="62.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">The dangling else</text>
+<text x="40.0" y="96.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">Input  if (a &gt; 0) if (a &lt; 9) turn a; else turn 5;   Grammar: IfStmt → if ( E ) Stmt ElsePart     ElsePart → else Stmt | ε</text>
+<text x="40.0" y="200.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">1.  else belongs to the inner if  (chosen)</text>
+<line x1="503.5" y1="272.0" x2="503.5" y2="332.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="503.5" y1="358.0" x2="71.2" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="503.5" y1="358.0" x2="108.9" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="503.5" y1="358.0" x2="171.4" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="503.5" y1="358.0" x2="234.0" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="503.5" y1="358.0" x2="502.0" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="503.5" y1="358.0" x2="935.9" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="444.0" x2="502.0" y2="504.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="530.0" x2="271.8" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="530.0" x2="309.5" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="530.0" x2="372.0" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="530.0" x2="434.6" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="530.0" x2="550.9" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="502.0" y1="530.0" x2="732.3" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="550.9" y1="616.0" x2="550.9" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="550.9" y1="702.0" x2="481.5" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="550.9" y1="702.0" x2="557.8" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="550.9" y1="702.0" x2="620.4" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="732.3" y1="616.0" x2="667.2" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="732.3" y1="616.0" x2="797.3" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="797.3" y1="702.0" x2="797.3" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="797.3" y1="788.0" x2="727.8" y2="848.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="797.3" y1="788.0" x2="804.1" y2="848.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="797.3" y1="788.0" x2="866.7" y2="848.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="935.9" y1="444.0" x2="935.9" y2="504.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<rect x="464.5" y="246.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="503.5" y="264.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="464.5" y="332.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="503.5" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">IfStmt</text>
+<text x="71.2" y="436.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">if</text>
+<text x="108.9" y="436.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="132.4" y="418.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="171.4" y="436.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="171.4" y="454.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">a &gt; 0</text>
+<text x="234.0" y="436.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">)</text>
+<rect x="463.0" y="418.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="502.0" y="436.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="463.0" y="504.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="502.0" y="522.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">IfStmt</text>
+<text x="271.8" y="608.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">if</text>
+<text x="309.5" y="608.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="333.0" y="590.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="372.0" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="372.0" y="626.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">a &lt; 9</text>
+<text x="434.6" y="608.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">)</text>
+<rect x="511.9" y="590.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="550.9" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="509.5" y="676.0" width="82.8" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="550.9" y="694.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Command</text>
+<text x="481.5" y="780.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">turn</text>
+<rect x="518.8" y="762.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="557.8" y="780.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="557.8" y="798.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">a</text>
+<text x="620.4" y="780.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">;</text>
+<rect x="686.7" y="590.0" width="91.2" height="26.0" rx="6" fill="#FFFFFF" stroke="#2E7D4F" stroke-width="1.6"/>
+<text x="732.3" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">ElsePart</text>
+<text x="667.2" y="694.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#2E7D4F" text-anchor="middle" xml:space="preserve">else</text>
+<rect x="758.3" y="676.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="797.3" y="694.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="755.9" y="762.0" width="82.8" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="797.3" y="780.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Command</text>
+<text x="727.8" y="866.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">turn</text>
+<rect x="765.1" y="848.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="804.1" y="866.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="804.1" y="884.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">5</text>
+<text x="866.7" y="866.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">;</text>
+<rect x="890.3" y="418.0" width="91.2" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="935.9" y="436.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">ElsePart</text>
+<text x="935.9" y="522.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B675F" text-anchor="middle" font-style="italic" xml:space="preserve">ε</text>
+<text x="1250.0" y="200.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">2.  else belongs to the outer if  (rejected)</text>
+<line x1="1664.3" y1="272.0" x2="1664.3" y2="332.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1664.3" y1="358.0" x2="1281.2" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1664.3" y1="358.0" x2="1318.9" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1664.3" y1="358.0" x2="1381.5" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1664.3" y1="358.0" x2="1444.0" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1664.3" y1="358.0" x2="1690.7" y2="418.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1664.3" y1="358.0" x2="2047.5" y2="418.0" stroke="#B9B3A6" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="1690.7" y1="444.0" x2="1690.7" y2="504.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1690.7" y1="530.0" x2="1481.8" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1690.7" y1="530.0" x2="1519.5" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1690.7" y1="530.0" x2="1582.0" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1690.7" y1="530.0" x2="1644.6" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1690.7" y1="530.0" x2="1760.9" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1690.7" y1="530.0" x2="1899.5" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1760.9" y1="616.0" x2="1760.9" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1760.9" y1="702.0" x2="1691.5" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1760.9" y1="702.0" x2="1767.8" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1760.9" y1="702.0" x2="1830.4" y2="762.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="1899.5" y1="616.0" x2="1899.5" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="2047.5" y1="444.0" x2="1982.4" y2="504.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="2047.5" y1="444.0" x2="2112.5" y2="504.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="2112.5" y1="530.0" x2="2112.5" y2="590.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="2112.5" y1="616.0" x2="2043.0" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="2112.5" y1="616.0" x2="2119.3" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<line x1="2112.5" y1="616.0" x2="2181.9" y2="676.0" stroke="#B9B3A6" stroke-width="1.3"/>
+<rect x="1625.3" y="246.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1664.3" y="264.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="1625.3" y="332.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1664.3" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">IfStmt</text>
+<text x="1281.2" y="436.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">if</text>
+<text x="1318.9" y="436.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="1342.5" y="418.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1381.5" y="436.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="1381.5" y="454.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">a &gt; 0</text>
+<text x="1444.0" y="436.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">)</text>
+<rect x="1651.7" y="418.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1690.7" y="436.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="1651.7" y="504.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1690.7" y="522.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">IfStmt</text>
+<text x="1481.8" y="608.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">if</text>
+<text x="1519.5" y="608.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="1543.0" y="590.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1582.0" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="1582.0" y="626.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">a &lt; 9</text>
+<text x="1644.6" y="608.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">)</text>
+<rect x="1721.9" y="590.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1760.9" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="1719.5" y="676.0" width="82.8" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1760.9" y="694.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Command</text>
+<text x="1691.5" y="780.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">turn</text>
+<rect x="1728.8" y="762.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1767.8" y="780.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="1767.8" y="798.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">a</text>
+<text x="1830.4" y="780.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">;</text>
+<rect x="1854.0" y="590.0" width="91.2" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1899.5" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">ElsePart</text>
+<text x="1899.5" y="694.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B675F" text-anchor="middle" font-style="italic" xml:space="preserve">ε</text>
+<rect x="2001.9" y="418.0" width="91.2" height="26.0" rx="6" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="2047.5" y="436.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">ElsePart</text>
+<text x="1982.4" y="522.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#B3261E" text-anchor="middle" xml:space="preserve">else</text>
+<rect x="2073.5" y="504.0" width="78.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="2112.5" y="522.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Stmt</text>
+<rect x="2071.1" y="590.0" width="82.8" height="26.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="2112.5" y="608.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">Command</text>
+<text x="2043.0" y="694.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">turn</text>
+<rect x="2080.3" y="676.0" width="78.0" height="43.0" rx="6" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="2119.3" y="694.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">E</text>
+<text x="2119.3" y="712.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#2F5FD0" text-anchor="middle" xml:space="preserve">5</text>
+<text x="2181.9" y="694.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="middle" xml:space="preserve">;</text>
+<rect x="40.0" y="950.0" width="1150.0" height="270.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="64.0" y="984.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Why the LL(1) table has a conflict</text>
+<text x="64.0" y="1026.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">else ∈ FIRST(else Stmt)</text>
+<text x="370.0" y="1026.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">so M[ElsePart, else] gets  ElsePart → else Stmt</text>
+<text x="64.0" y="1056.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">else ∈ FOLLOW(ElsePart)</text>
+<text x="370.0" y="1056.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">IfStmt → if ( E ) Stmt ElsePart  puts FIRST(ElsePart) in FOLLOW(Stmt),</text>
+<text x="64.0" y="1086.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve"></text>
+<text x="370.0" y="1086.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">and FOLLOW(Stmt) ⊆ FOLLOW(IfStmt) ⊆ FOLLOW(ElsePart)</text>
+<text x="64.0" y="1116.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve"></text>
+<text x="370.0" y="1116.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">so M[ElsePart, else] also gets  ElsePart → ε</text>
+<text x="64.0" y="1186.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">Two productions in one cell: strictly the grammar is not LL(1), at this one cell only.</text>
+<rect x="1250.0" y="950.0" width="1210.0" height="270.0" rx="10" fill="#FFFFFF" stroke="#2E7D4F" stroke-width="1.6"/>
+<text x="1274.0" y="984.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">Resolution in grammar.py, when the table is built</text>
+<rect x="1274.0" y="1006.0" width="520.0" height="92.0" rx="6" fill="#EAE5DA" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1290.0" y="1034.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">M[ElsePart, else]</text>
+<text x="1290.0" y="1060.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">ElsePart → else Stmt</text>
+<text x="1290.0" y="1084.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#B3261E" text-anchor="start" xml:space="preserve">ElsePart → ε</text>
+<line x1="1290.0" y1="1079.0" x2="1416.0" y2="1079.0" stroke="#B3261E" stroke-width="1.5"/>
+<text x="1820.0" y="1034.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Keep else Stmt, drop ε: an else always matches</text>
+<text x="1820.0" y="1058.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">the nearest unmatched if, as in C and Java.</text>
+<text x="1820.0" y="1090.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">Dragon Book, Section 4.4.3, Example 4.33.</text>
+<text x="1274.0" y="1136.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Generated code for this input: turn 5 runs only when a &gt; 0 and a &gt;= 9.</text>
+<text x="1274.0" y="1164.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#2F5FD0" text-anchor="start" xml:space="preserve">if a &gt; 0 goto L1; goto L4;  L1: if a &lt; 9 goto L2; goto L3;  L2: turn a; goto L4;  L3: turn 5;  L4:</text>
+<text x="1274.0" y="1192.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">The parser stays deterministic: one production per cell after the rule is applied.</text>
+</svg>

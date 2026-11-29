@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2031" height="960" viewBox="0 0 2031 960">
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="28" y="40" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#1B1F2A">LL(1) table, part 1 of 3: identifiers, constants, operators, punctuation</text>
+<text x="28" y="66" font-family="'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#4A5160">Empty cell = error. Grey = epsilon production. Orange = dangling-else conflict, resolved to ElsePart → else Stmt. relop = == != &lt; &gt; &lt;= &gt;=</text>
+<rect x="28" y="92" width="1975.98" height="30" fill="#1B1F2A"/>
+<text x="82.15" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">A \ a</text>
+<text x="249.46" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">id</text>
+<text x="408.34" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">num</text>
+<text x="499.78" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">hex</text>
+<text x="608.08" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">relop</text>
+<text x="729.025" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">+</text>
+<text x="845.755" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">-</text>
+<text x="962.485" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">*</text>
+<text x="1079.21" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">/</text>
+<text x="1195.94" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">%</text>
+<text x="1308.46" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">(</text>
+<text x="1399.9" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">)</text>
+<text x="1550.35" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">{</text>
+<text x="1726.09" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">}</text>
+<text x="1842.82" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">,</text>
+<text x="1934.26" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">;</text>
+<text x="1987.76" y="112" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">=</text>
+<rect x="28" y="122" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="142" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Program</text>
+<text x="249.46" y="142" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">Program → StmtList</text>
+<text x="1550.35" y="142" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">Program → StmtList</text>
+<rect x="28" y="152" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="172" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">StmtList</text>
+<text x="249.46" y="172" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">StmtList → Stmt StmtList</text>
+<text x="1550.35" y="172" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">StmtList → Stmt StmtList</text>
+<rect x="1663.51" y="152" width="125.16" height="30" fill="#F1EEE6"/>
+<text x="1726.09" y="172" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">StmtList → ε</text>
+<rect x="28" y="182" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="202" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Stmt</text>
+<text x="249.46" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">Stmt → Assign</text>
+<text x="1550.35" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">Stmt → Block</text>
+<rect x="28" y="212" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="232" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Decl</text>
+<rect x="28" y="242" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="262" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Type</text>
+<rect x="28" y="272" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="292" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Assign</text>
+<text x="249.46" y="292" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">Assign → id = E ;</text>
+<rect x="28" y="302" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="322" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Command</text>
+<rect x="28" y="332" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="352" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Shape</text>
+<rect x="28" y="362" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="382" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">RepeatStmt</text>
+<rect x="28" y="392" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="412" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">WhileStmt</text>
+<rect x="28" y="422" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="442" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">IfStmt</text>
+<rect x="28" y="452" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="472" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">ElsePart</text>
+<rect x="136.3" y="452" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="249.46" y="472" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">ElsePart → ε</text>
+<rect x="1437.19" y="452" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="1550.35" y="472" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">ElsePart → ε</text>
+<rect x="1663.51" y="452" width="125.16" height="30" fill="#F1EEE6"/>
+<text x="1726.09" y="472" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">ElsePart → ε</text>
+<rect x="28" y="482" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="502" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">Block</text>
+<text x="1550.35" y="502" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">Block → { StmtList }</text>
+<rect x="28" y="512" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="532" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">E</text>
+<text x="249.46" y="532" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">E → T E'</text>
+<text x="408.34" y="532" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">E → T E'</text>
+<text x="499.78" y="532" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">E → T E'</text>
+<text x="845.755" y="532" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">E → T E'</text>
+<text x="1308.46" y="532" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">E → T E'</text>
+<rect x="28" y="542" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="562" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">E'</text>
+<rect x="1362.61" y="542" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1399.9" y="562" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">E' → ε</text>
+<rect x="1437.19" y="542" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="1550.35" y="562" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">E' → ε</text>
+<rect x="1788.67" y="542" width="108.3" height="30" fill="#F1EEE6"/>
+<text x="1842.82" y="562" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">E' → ε</text>
+<rect x="1896.97" y="542" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1934.26" y="562" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">E' → ε</text>
+<rect x="28" y="572" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="592" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">T</text>
+<text x="249.46" y="592" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">T → N T'</text>
+<text x="408.34" y="592" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">T → N T'</text>
+<text x="499.78" y="592" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">T → N T'</text>
+<text x="845.755" y="592" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">T → N T'</text>
+<text x="1308.46" y="592" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">T → N T'</text>
+<rect x="28" y="602" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="622" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">T'</text>
+<rect x="1362.61" y="602" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1399.9" y="622" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">T' → ε</text>
+<rect x="1437.19" y="602" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="1550.35" y="622" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">T' → ε</text>
+<rect x="1788.67" y="602" width="108.3" height="30" fill="#F1EEE6"/>
+<text x="1842.82" y="622" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">T' → ε</text>
+<rect x="1896.97" y="602" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1934.26" y="622" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">T' → ε</text>
+<rect x="28" y="632" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="652" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">N</text>
+<text x="249.46" y="652" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">N → R</text>
+<text x="408.34" y="652" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">N → R</text>
+<text x="499.78" y="652" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">N → R</text>
+<text x="845.755" y="652" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">N → R</text>
+<text x="1308.46" y="652" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">N → R</text>
+<rect x="28" y="662" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="682" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">R</text>
+<text x="249.46" y="682" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">R → A R'</text>
+<text x="408.34" y="682" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">R → A R'</text>
+<text x="499.78" y="682" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">R → A R'</text>
+<text x="845.755" y="682" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">R → A R'</text>
+<text x="1308.46" y="682" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">R → A R'</text>
+<rect x="28" y="692" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="712" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">R'</text>
+<text x="608.08" y="712" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">R' → relop A</text>
+<rect x="1362.61" y="692" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1399.9" y="712" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">R' → ε</text>
+<rect x="1437.19" y="692" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="1550.35" y="712" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">R' → ε</text>
+<rect x="1788.67" y="692" width="108.3" height="30" fill="#F1EEE6"/>
+<text x="1842.82" y="712" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">R' → ε</text>
+<rect x="1896.97" y="692" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1934.26" y="712" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">R' → ε</text>
+<rect x="28" y="722" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="742" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">A</text>
+<text x="249.46" y="742" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A → M A'</text>
+<text x="408.34" y="742" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A → M A'</text>
+<text x="499.78" y="742" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A → M A'</text>
+<text x="845.755" y="742" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A → M A'</text>
+<text x="1308.46" y="742" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A → M A'</text>
+<rect x="28" y="752" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="772" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">A'</text>
+<rect x="545.5" y="752" width="125.16" height="30" fill="#F1EEE6"/>
+<text x="608.08" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">A' → ε</text>
+<text x="729.025" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A' → + M A'</text>
+<text x="845.755" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">A' → - M A'</text>
+<rect x="1362.61" y="752" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1399.9" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">A' → ε</text>
+<rect x="1437.19" y="752" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="1550.35" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">A' → ε</text>
+<rect x="1788.67" y="752" width="108.3" height="30" fill="#F1EEE6"/>
+<text x="1842.82" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">A' → ε</text>
+<rect x="1896.97" y="752" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1934.26" y="772" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">A' → ε</text>
+<rect x="28" y="782" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="802" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">M</text>
+<text x="249.46" y="802" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M → U M'</text>
+<text x="408.34" y="802" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M → U M'</text>
+<text x="499.78" y="802" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M → U M'</text>
+<text x="845.755" y="802" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M → U M'</text>
+<text x="1308.46" y="802" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M → U M'</text>
+<rect x="28" y="812" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="832" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">M'</text>
+<rect x="545.5" y="812" width="125.16" height="30" fill="#F1EEE6"/>
+<text x="608.08" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<rect x="670.66" y="812" width="116.73" height="30" fill="#F1EEE6"/>
+<text x="729.025" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<rect x="787.39" y="812" width="116.73" height="30" fill="#F1EEE6"/>
+<text x="845.755" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<text x="962.485" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M' → * U M'</text>
+<text x="1079.21" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M' → / U M'</text>
+<text x="1195.94" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">M' → % U M'</text>
+<rect x="1362.61" y="812" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1399.9" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<rect x="1437.19" y="812" width="226.32" height="30" fill="#F1EEE6"/>
+<text x="1550.35" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<rect x="1788.67" y="812" width="108.3" height="30" fill="#F1EEE6"/>
+<text x="1842.82" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<rect x="1896.97" y="812" width="74.58" height="30" fill="#F1EEE6"/>
+<text x="1934.26" y="832" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#555555">M' → ε</text>
+<rect x="28" y="842" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="862" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">U</text>
+<text x="249.46" y="862" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">U → F</text>
+<text x="408.34" y="862" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">U → F</text>
+<text x="499.78" y="862" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">U → F</text>
+<text x="845.755" y="862" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">U → - U</text>
+<text x="1308.46" y="862" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">U → F</text>
+<rect x="28" y="872" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="892" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">F</text>
+<text x="249.46" y="892" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">F → id</text>
+<text x="408.34" y="892" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">F → num</text>
+<text x="499.78" y="892" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">F → hex</text>
+<text x="1308.46" y="892" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">F → ( E F'</text>
+<rect x="28" y="902" width="108.3" height="30" fill="#EFEBE2"/>
+<text x="40" y="922" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1B1F2A">F'</text>
+<text x="1399.9" y="922" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">F' → )</text>
+<text x="1842.82" y="922" text-anchor="middle" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#1B1F2A">F' → , E )</text>
+<line x1="28" y1="92" x2="28" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="136.3" y1="92" x2="136.3" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="362.62" y1="92" x2="362.62" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="454.06" y1="92" x2="454.06" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="545.5" y1="92" x2="545.5" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="670.66" y1="92" x2="670.66" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="787.39" y1="92" x2="787.39" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="904.12" y1="92" x2="904.12" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1020.85" y1="92" x2="1020.85" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1137.58" y1="92" x2="1137.58" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1254.31" y1="92" x2="1254.31" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1362.61" y1="92" x2="1362.61" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1437.19" y1="92" x2="1437.19" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1663.51" y1="92" x2="1663.51" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1788.67" y1="92" x2="1788.67" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1896.97" y1="92" x2="1896.97" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="1971.55" y1="92" x2="1971.55" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="2003.98" y1="92" x2="2003.98" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="92" x2="2003.98" y2="92" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="122" x2="2003.98" y2="122" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="152" x2="2003.98" y2="152" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="182" x2="2003.98" y2="182" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="212" x2="2003.98" y2="212" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="242" x2="2003.98" y2="242" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="272" x2="2003.98" y2="272" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="302" x2="2003.98" y2="302" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="332" x2="2003.98" y2="332" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="362" x2="2003.98" y2="362" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="392" x2="2003.98" y2="392" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="422" x2="2003.98" y2="422" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="452" x2="2003.98" y2="452" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="482" x2="2003.98" y2="482" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="512" x2="2003.98" y2="512" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="542" x2="2003.98" y2="542" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="572" x2="2003.98" y2="572" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="602" x2="2003.98" y2="602" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="632" x2="2003.98" y2="632" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="662" x2="2003.98" y2="662" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="692" x2="2003.98" y2="692" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="722" x2="2003.98" y2="722" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="752" x2="2003.98" y2="752" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="782" x2="2003.98" y2="782" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="812" x2="2003.98" y2="812" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="842" x2="2003.98" y2="842" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="872" x2="2003.98" y2="872" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="902" x2="2003.98" y2="902" stroke="#B9B3A6" stroke-width="1"/>
+<line x1="28" y1="932" x2="2003.98" y2="932" stroke="#B9B3A6" stroke-width="1"/>
+</svg>

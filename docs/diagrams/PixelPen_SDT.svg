@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="1596" viewBox="0 0 2240 1596">
+<rect width="100%%" height="100%%" fill="#FBFAF7"/>
+<text x="40" y="62" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F1F1F">Syntax-directed translation scheme</text>
+<text x="40" y="96" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6B675F">PixelPen to three-address code. The scheme is L-attributed: every inherited attribute depends only on the parent or on siblings to its left, so it runs in one left-to-right pass.</text>
+<text x="40" y="140" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6B675F"><tspan font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" fill="#1F1F1F">addr</tspan>  synthesized: the name, constant or temporary holding the value</text>
+<text x="760" y="140" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6B675F"><tspan font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" fill="#1F1F1F">inh, syn</tspan>  inherited and synthesized halves of a tail nonterminal (E', T', R', A', M', F')</text>
+<text x="1480" y="140" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6B675F"><tspan font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" fill="#1F1F1F">code</tspan>  synthesized: the instructions for the construct;  || joins code</text>
+<text x="40" y="170" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6B675F"><tspan font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" fill="#B4690E">true, false, next</tspan>  inherited labels: where a condition jumps, and the statement after S</text>
+<text x="760" y="170" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6B675F"><tspan font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" fill="#2F5FD0">newtemp, newlabel</tspan>  return t1, t2, ... and L1, L2, ...;  gen emits one instruction;  label(L) emits L:</text>
+<rect x="40" y="250" width="1050" height="1252" rx="10" fill="#FFFFFF" stroke="#B9B3A6"/>
+<path d="M41 251 h1048 v52 h-1048 z" fill="#EAE5DA"/>
+<text x="64" y="274" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F">A.  Expressions and assignment on the LL(1) grammar</text>
+<text x="64" y="294" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#6B675F">Actions in { } run at that point of the right side. The tails pass the left operand down, which keeps - / % left-associative.</text>
+<text x="64" y="340" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">Assign</text>
+<text x="152" y="340" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="340" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">id = E ;  </tspan><tspan fill="#2F5FD0">{ gen(id.name '=' E.addr) }</tspan></text>
+<text x="64" y="377" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">Decl</text>
+<text x="152" y="377" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="377" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">Type id = E ;  </tspan><tspan fill="#2F5FD0">{ insert(id.name, Type.type);</tspan></text>
+<text x="182" y="402" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#2F5FD0">                gen(id.name '=' E.addr) }</tspan></text>
+<line x1="64" y1="427" x2="1066" y2="427" stroke="#B9B3A6" stroke-dasharray="3 4"/>
+<text x="64" y="453" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">E</text>
+<text x="152" y="453" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="453" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">T  </tspan><tspan fill="#2F5FD0">{ E'.inh = T.addr }</tspan><tspan fill="#1F1F1F">  E'  </tspan><tspan fill="#2F5FD0">{ E.addr = E'.syn }</tspan></text>
+<text x="64" y="490" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">E'</text>
+<text x="152" y="490" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="490" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">ε  </tspan><tspan fill="#2F5FD0">{ E'.syn = E'.inh }</tspan></text>
+<text x="64" y="527" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">T</text>
+<text x="152" y="527" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="527" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">N  </tspan><tspan fill="#2F5FD0">{ T'.inh = N.addr }</tspan><tspan fill="#1F1F1F">  T'  </tspan><tspan fill="#2F5FD0">{ T.addr = T'.syn }</tspan></text>
+<text x="64" y="564" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">T'</text>
+<text x="152" y="564" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="564" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">ε  </tspan><tspan fill="#2F5FD0">{ T'.syn = T'.inh }</tspan></text>
+<text x="64" y="601" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">N</text>
+<text x="152" y="601" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="601" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">R  </tspan><tspan fill="#2F5FD0">{ N.addr = R.addr }</tspan></text>
+<text x="64" y="638" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">R</text>
+<text x="152" y="638" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="638" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">A  </tspan><tspan fill="#2F5FD0">{ R'.inh = A.addr }</tspan><tspan fill="#1F1F1F">  R'  </tspan><tspan fill="#2F5FD0">{ R.addr = R'.syn }</tspan></text>
+<text x="64" y="675" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">R'</text>
+<text x="152" y="675" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="675" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">ε  </tspan><tspan fill="#2F5FD0">{ R'.syn = R'.inh }</tspan></text>
+<line x1="64" y1="700" x2="1066" y2="700" stroke="#B9B3A6" stroke-dasharray="3 4"/>
+<text x="64" y="726" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">A</text>
+<text x="152" y="726" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="726" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">M  </tspan><tspan fill="#2F5FD0">{ A'.inh = M.addr }</tspan><tspan fill="#1F1F1F">  A'  </tspan><tspan fill="#2F5FD0">{ A.addr = A'.syn }</tspan></text>
+<text x="64" y="763" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">A'</text>
+<text x="152" y="763" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="763" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">+ M  </tspan><tspan fill="#2F5FD0">{ A1'.inh = newtemp();</tspan></text>
+<text x="182" y="788" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#2F5FD0">       gen(A1'.inh '=' A'.inh '+' M.addr) }</tspan></text>
+<text x="182" y="813" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">A1'  </tspan><tspan fill="#2F5FD0">{ A'.syn = A1'.syn }</tspan></text>
+<text x="64" y="850" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">A'</text>
+<text x="152" y="850" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="850" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#6B675F" font-style="italic">- M A1'  same as above with '-'</tspan></text>
+<text x="64" y="887" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">A'</text>
+<text x="152" y="887" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="887" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">ε  </tspan><tspan fill="#2F5FD0">{ A'.syn = A'.inh }</tspan></text>
+<line x1="64" y1="912" x2="1066" y2="912" stroke="#B9B3A6" stroke-dasharray="3 4"/>
+<text x="64" y="938" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">M</text>
+<text x="152" y="938" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="938" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">U  </tspan><tspan fill="#2F5FD0">{ M'.inh = U.addr }</tspan><tspan fill="#1F1F1F">  M'  </tspan><tspan fill="#2F5FD0">{ M.addr = M'.syn }</tspan></text>
+<text x="64" y="975" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">M'</text>
+<text x="152" y="975" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="975" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">* U  </tspan><tspan fill="#2F5FD0">{ M1'.inh = newtemp();</tspan></text>
+<text x="182" y="1000" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#2F5FD0">       gen(M1'.inh '=' M'.inh '*' U.addr) }</tspan></text>
+<text x="182" y="1025" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">M1'  </tspan><tspan fill="#2F5FD0">{ M'.syn = M1'.syn }</tspan></text>
+<text x="64" y="1062" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">M'</text>
+<text x="152" y="1062" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1062" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#6B675F" font-style="italic">/ U M1'  and  % U M1'  same as above</tspan></text>
+<text x="64" y="1099" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">M'</text>
+<text x="152" y="1099" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1099" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">ε  </tspan><tspan fill="#2F5FD0">{ M'.syn = M'.inh }</tspan></text>
+<line x1="64" y1="1124" x2="1066" y2="1124" stroke="#B9B3A6" stroke-dasharray="3 4"/>
+<text x="64" y="1150" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">U</text>
+<text x="152" y="1150" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1150" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">- U1  </tspan><tspan fill="#2F5FD0">{ U.addr = newtemp();</tspan></text>
+<text x="182" y="1175" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#2F5FD0">        gen(U.addr '=' 'minus' U1.addr) }</tspan></text>
+<text x="64" y="1212" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">U</text>
+<text x="152" y="1212" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1212" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">F  </tspan><tspan fill="#2F5FD0">{ U.addr = F.addr }</tspan></text>
+<text x="64" y="1249" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">F</text>
+<text x="152" y="1249" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1249" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">num  </tspan><tspan fill="#2F5FD0">{ F.addr = num.value }</tspan></text>
+<text x="64" y="1286" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">F</text>
+<text x="152" y="1286" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1286" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">hex  </tspan><tspan fill="#2F5FD0">{ F.addr = hex.value }</tspan></text>
+<text x="64" y="1323" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">F</text>
+<text x="152" y="1323" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1323" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">id  </tspan><tspan fill="#2F5FD0">{ F.addr = lookup(id.name) }</tspan></text>
+<text x="64" y="1360" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">F</text>
+<text x="152" y="1360" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1360" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">( E  </tspan><tspan fill="#2F5FD0">{ F'.inh = E.addr }</tspan><tspan fill="#1F1F1F">  F'  </tspan><tspan fill="#2F5FD0">{ F.addr = F'.syn }</tspan></text>
+<text x="64" y="1397" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">F'</text>
+<text x="152" y="1397" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1397" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">)  </tspan><tspan fill="#2F5FD0">{ F'.syn = F'.inh }</tspan></text>
+<text x="64" y="1434" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">F'</text>
+<text x="152" y="1434" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#6B675F">→</text>
+<text x="182" y="1434" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#1F1F1F">, E )  </tspan><tspan fill="#2F5FD0">{ F'.syn = newtemp();</tspan></text>
+<text x="182" y="1459" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#2F5FD0">         gen(F'.syn '=' 'mkpoint' F'.inh ',' E.addr) }</tspan></text>
+<rect x="1150" y="250" width="1050" height="1168" rx="10" fill="#FFFFFF" stroke="#B9B3A6"/>
+<path d="M1151 251 h1048 v52 h-1048 z" fill="#EAE5DA"/>
+<text x="1174" y="274" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F">B.  Statements and conditions (jumping code, short-circuit)</text>
+<text x="1174" y="294" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#6B675F">Rule form on the precedence grammar, B is an expression used as a condition. Unused labels are removed afterwards.</text>
+<text x="1174" y="340" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → id = E ;</text>
+<text x="1474" y="340" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = E.code || gen(id.name '=' E.addr)</text>
+<text x="1174" y="377" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → turn E ;</text>
+<text x="1474" y="377" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = E.code || gen('param' E.addr)</text>
+<text x="1474" y="402" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('call turn, 1')</text>
+<text x="1474" y="427" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#6B675F" font-style="italic">forward, moveto, pencolor alike; penup, pendown: 'call p, 0'</tspan></text>
+<text x="1174" y="464" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → circle E1 , E2 ;</text>
+<text x="1474" y="464" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = E1.code || E2.code</text>
+<text x="1474" y="489" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('param' E1.addr) || gen('param' E2.addr)</text>
+<text x="1474" y="514" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('call circle, 2')      square, line alike</text>
+<line x1="1174" y1="539" x2="2176" y2="539" stroke="#B9B3A6" stroke-dasharray="3 4"/>
+<text x="1174" y="565" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → if ( B ) S1</text>
+<text x="1474" y="565" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B.true</tspan> = newlabel()   <tspan fill="#B4690E" font-weight="700">B.false</tspan> = S.next   <tspan fill="#B4690E" font-weight="700">S1.next</tspan> = S.next</text>
+<text x="1474" y="590" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = B.code || label(B.true) || S1.code</text>
+<text x="1174" y="627" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → if ( B ) S1 else S2</text>
+<text x="1474" y="627" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B.true</tspan> = newlabel()   <tspan fill="#B4690E" font-weight="700">B.false</tspan> = newlabel()</text>
+<text x="1474" y="652" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">S1.next</tspan> = S.next      <tspan fill="#B4690E" font-weight="700">S2.next</tspan> = S.next</text>
+<text x="1474" y="677" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = B.code || label(B.true) || S1.code</text>
+<text x="1474" y="702" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('goto' S.next) || label(B.false) || S2.code</text>
+<text x="1174" y="739" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → while ( B ) S1</text>
+<text x="1474" y="739" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">begin = newlabel()   <tspan fill="#B4690E" font-weight="700">B.true</tspan> = newlabel()</text>
+<text x="1474" y="764" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B.false</tspan> = S.next     <tspan fill="#B4690E" font-weight="700">S1.next</tspan> = begin</text>
+<text x="1474" y="789" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = label(begin) || B.code || label(B.true)</text>
+<text x="1474" y="814" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || S1.code || gen('goto' begin)</text>
+<text x="1174" y="851" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">S → repeat E S1</text>
+<text x="1474" y="851" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">count = newtemp()   i = newtemp()</text>
+<text x="1474" y="876" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">begin = newlabel()  step = newlabel()   <tspan fill="#B4690E" font-weight="700">S1.next</tspan> = step</text>
+<text x="1474" y="901" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">S.code = E.code || gen(count '=' E.addr) || gen(i '=' 0)</text>
+<text x="1474" y="926" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || label(begin) || gen('if' i '&gt;=' count 'goto' S.next)</text>
+<text x="1474" y="951" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || S1.code || label(step) || gen(i '=' i '+' 1)</text>
+<text x="1474" y="976" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('goto' begin)</text>
+<text x="1174" y="1013" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">L → S L1</text>
+<text x="1474" y="1013" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">S.next</tspan> = newlabel()</text>
+<text x="1474" y="1038" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">L.code = S.code || label(S.next) || L1.code</text>
+<line x1="1174" y1="1063" x2="2176" y2="1063" stroke="#B9B3A6" stroke-dasharray="3 4"/>
+<text x="1174" y="1089" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">B → B1 or B2</text>
+<text x="1474" y="1089" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B1.true</tspan> = B.true    <tspan fill="#B4690E" font-weight="700">B1.false</tspan> = newlabel()</text>
+<text x="1474" y="1114" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B2.true</tspan> = B.true    <tspan fill="#B4690E" font-weight="700">B2.false</tspan> = B.false</text>
+<text x="1474" y="1139" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">B.code = B1.code || label(B1.false) || B2.code</text>
+<text x="1174" y="1176" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">B → B1 and B2</text>
+<text x="1474" y="1176" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B1.true</tspan> = newlabel()   <tspan fill="#B4690E" font-weight="700">B1.false</tspan> = B.false</text>
+<text x="1474" y="1201" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B2.true</tspan> = B.true       <tspan fill="#B4690E" font-weight="700">B2.false</tspan> = B.false</text>
+<text x="1474" y="1226" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">B.code = B1.code || label(B1.true) || B2.code</text>
+<text x="1174" y="1263" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">B → not B1</text>
+<text x="1474" y="1263" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#B4690E" font-weight="700">B1.true</tspan> = B.false   <tspan fill="#B4690E" font-weight="700">B1.false</tspan> = B.true</text>
+<text x="1474" y="1288" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">B.code = B1.code</text>
+<text x="1174" y="1325" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F">B → E1 relop E2</text>
+<text x="1474" y="1325" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">B.code = E1.code || E2.code</text>
+<text x="1474" y="1350" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('if' E1.addr relop.op E2.addr 'goto' B.true)</text>
+<text x="1474" y="1375" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">         || gen('goto' B.false)</text>
+<text x="40" y="1562" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6B675F">or, and, not and relop (E' → or T E',  T' → and N T',  N → not N,  R' → relop A) type as bool and appear only inside conditions, so Part B translates them as jumps instead of values.</text>
+</svg>

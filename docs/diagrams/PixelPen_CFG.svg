@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="1818" viewBox="0 0 1960 1818"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B675F"/></marker></defs><rect width="100%" height="100%" fill="#FBFAF7"/>
+<text x="40.0" y="62.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Basic blocks and control flow graph</text>
+<text x="40.0" y="96.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">The 28 instructions of the case study. A leader is the first instruction, any jump target, or the instruction after a jump.</text>
+<rect x="620.0" y="250.0" width="330.0" height="182.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M621 251 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="634.0" y="271.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B1</text>
+<text x="936.0" y="271.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">lines 1 to 6</text>
+<text x="634.0" y="302.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 1</text>
+<text x="712.0" y="302.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">size = 20</text>
+<text x="634.0" y="325.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 2</text>
+<text x="712.0" y="325.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">petal = #FF5733</text>
+<text x="634.0" y="348.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 3</text>
+<text x="712.0" y="348.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">param petal</text>
+<text x="634.0" y="371.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 4</text>
+<text x="712.0" y="371.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">call pencolor, 1</text>
+<text x="634.0" y="394.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 5</text>
+<text x="712.0" y="394.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t1 = 6</text>
+<text x="634.0" y="417.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 6</text>
+<text x="712.0" y="417.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t2 = 0</text>
+<rect x="620.0" y="502.0" width="330.0" height="67.0" rx="8" fill="#FFFFFF" stroke="#2F5FD0" stroke-width="1.4"/>
+<path d="M621 503 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="634.0" y="523.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B2</text>
+<text x="936.0" y="523.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">line 7</text>
+<text x="634.0" y="554.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 7</text>
+<text x="664.0" y="554.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">L1:</text>
+<text x="712.0" y="554.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">if t2 &gt;= t1 goto L6</text>
+<rect x="620.0" y="639.0" width="330.0" height="67.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M621 640 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="634.0" y="660.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B3</text>
+<text x="936.0" y="660.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">line 8</text>
+<text x="634.0" y="691.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 8</text>
+<text x="712.0" y="691.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">if size &gt; 30 goto L2</text>
+<rect x="140.0" y="776.0" width="330.0" height="67.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M141 777 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="154.0" y="797.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B4</text>
+<text x="456.0" y="797.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">line 9</text>
+<text x="154.0" y="828.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve"> 9</text>
+<text x="232.0" y="828.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">goto L4</text>
+<rect x="1100.0" y="776.0" width="330.0" height="67.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M1101 777 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="1114.0" y="797.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B5</text>
+<text x="1416.0" y="797.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">line 10</text>
+<text x="1114.0" y="828.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">10</text>
+<text x="1144.0" y="828.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">L2:</text>
+<text x="1192.0" y="828.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">if size &lt; 100 goto L3</text>
+<rect x="620.0" y="913.0" width="330.0" height="67.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M621 914 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="634.0" y="934.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B6</text>
+<text x="936.0" y="934.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">line 11</text>
+<text x="634.0" y="965.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">11</text>
+<text x="712.0" y="965.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">goto L4</text>
+<rect x="1100.0" y="1050.0" width="330.0" height="159.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M1101 1051 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="1114.0" y="1071.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B7</text>
+<text x="1416.0" y="1071.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">lines 12 to 16</text>
+<text x="1114.0" y="1102.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">12</text>
+<text x="1144.0" y="1102.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">L3:</text>
+<text x="1192.0" y="1102.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t3 = mkpoint 0, 0</text>
+<text x="1114.0" y="1125.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">13</text>
+<text x="1192.0" y="1125.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">param t3</text>
+<text x="1114.0" y="1148.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">14</text>
+<text x="1192.0" y="1148.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">param size</text>
+<text x="1114.0" y="1171.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">15</text>
+<text x="1192.0" y="1171.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">call square, 2</text>
+<text x="1114.0" y="1194.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">16</text>
+<text x="1192.0" y="1194.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">goto L5</text>
+<rect x="140.0" y="1050.0" width="330.0" height="159.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M141 1051 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="154.0" y="1071.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B8</text>
+<text x="456.0" y="1071.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">lines 17 to 21</text>
+<text x="154.0" y="1102.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">17</text>
+<text x="184.0" y="1102.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">L4:</text>
+<text x="232.0" y="1102.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t4 = mkpoint 0, 0</text>
+<text x="154.0" y="1125.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">18</text>
+<text x="232.0" y="1125.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t5 = size / 2</text>
+<text x="154.0" y="1148.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">19</text>
+<text x="232.0" y="1148.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">param t4</text>
+<text x="154.0" y="1171.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">20</text>
+<text x="232.0" y="1171.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">param t5</text>
+<text x="154.0" y="1194.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">21</text>
+<text x="232.0" y="1194.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">call circle, 2</text>
+<rect x="620.0" y="1279.0" width="330.0" height="182.0" rx="8" fill="#FFFFFF" stroke="#2F5FD0" stroke-width="1.4"/>
+<path d="M621 1280 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="634.0" y="1300.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B9</text>
+<text x="936.0" y="1300.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">lines 22 to 27</text>
+<text x="634.0" y="1331.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">22</text>
+<text x="664.0" y="1331.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">L5:</text>
+<text x="712.0" y="1331.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">param 60</text>
+<text x="634.0" y="1354.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">23</text>
+<text x="712.0" y="1354.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">call turn, 1</text>
+<text x="634.0" y="1377.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">24</text>
+<text x="712.0" y="1377.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t6 = size + 20</text>
+<text x="634.0" y="1400.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">25</text>
+<text x="712.0" y="1400.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">size = t6</text>
+<text x="634.0" y="1423.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">26</text>
+<text x="712.0" y="1423.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">t2 = t2 + 1</text>
+<text x="634.0" y="1446.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">27</text>
+<text x="712.0" y="1446.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">goto L1</text>
+<rect x="1480.0" y="1531.0" width="330.0" height="67.0" rx="8" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M1481 1532 h328 v30 h-328 z" fill="#EAE5DA"/>
+<text x="1494.0" y="1552.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">B10</text>
+<text x="1796.0" y="1552.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="end" xml:space="preserve">line 28</text>
+<text x="1494.0" y="1583.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">28</text>
+<text x="1524.0" y="1583.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#B4690E" text-anchor="start" xml:space="preserve">L6:</text>
+<text x="1572.0" y="1583.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">halt</text>
+<path d="M785.0 434.0 C785.0 467.0 785.0 467.0 785.0 499.0" fill="none" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M952.0 535.5 H1645.0 V1528.0" fill="none" stroke="#2E7D4F" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1655.0" y="575.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">true: t2 &gt;= t1, exit</text>
+<path d="M725.0 571.0 C725.0 604.0 785.0 604.0 785.0 636.0" fill="none" stroke="#B3261E" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="763.0" y="600.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">false</text>
+<path d="M845.0 708.0 C845.0 741.0 1265.0 741.0 1265.0 773.0" fill="none" stroke="#2E7D4F" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1063.0" y="737.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">true</text>
+<path d="M725.0 708.0 C725.0 741.0 305.0 741.0 305.0 773.0" fill="none" stroke="#B3261E" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="523.0" y="737.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">false</text>
+<path d="M305.0 845.0 C305.0 946.5 305.0 946.5 305.0 1047.0" fill="none" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M1325.0 845.0 C1325.0 946.5 1265.0 946.5 1265.0 1047.0" fill="none" stroke="#2E7D4F" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1303.0" y="942.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">true</text>
+<path d="M1205.0 845.0 C1205.0 878.0 785.0 878.0 785.0 910.0" fill="none" stroke="#B3261E" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1003.0" y="874.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">false</text>
+<path d="M785.0 982.0 C785.0 1015.0 305.0 1015.0 305.0 1047.0" fill="none" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M1265.0 1211.0 C1265.0 1244.0 785.0 1244.0 785.0 1276.0" fill="none" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M305.0 1211.0 C305.0 1244.0 785.0 1244.0 785.0 1276.0" fill="none" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M618.0 1370.0 H60 V535.5 H617.0" fill="none" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="70.0" y="952.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#6B675F" text-anchor="start" xml:space="preserve">back edge: loop</text>
+<text x="40.0" y="1708.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Loop: B2 to B9, with B9 → B2 the back edge.  if-else: B7 (square) and B8 (circle) meet again at B9 (L5).</text>
+<text x="40.0" y="1736.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">The and is spread over B3 to B6: B3 tests size &gt; 30, B5 tests size &lt; 100; B4 and B6 are the false exits to B8.</text>
+<text x="40.0" y="1764.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">true = jump taken, false = fall through to the next instruction.</text>
+</svg>

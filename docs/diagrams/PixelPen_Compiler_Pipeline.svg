@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2370" height="900" viewBox="0 0 2370 900"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B675F"/></marker></defs><rect width="100%" height="100%" fill="#FBFAF7"/>
+<text x="40.0" y="62.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">The PixelPen compiler pipeline</text>
+<text x="40.0" y="96.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">Each phase, the module that implements it, what it hands to the next phase, and the errors it catches. Figures are for the case study.</text>
+<rect x="40.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M41 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="58.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Source program</text>
+<text x="58.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">examples/01_flower.pp</text>
+<text x="58.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">the integrated case study,</text>
+<text x="58.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">12 lines, one comment</text>
+<line x1="58.0" y1="416.0" x2="308.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="58.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="58.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">characters</text>
+<line x1="330.0" y1="355.0" x2="368.0" y2="355.0" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="374.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#2F5FD0" stroke-width="1.4"/>
+<path d="M375 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="392.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Lexical analysis</text>
+<text x="392.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">lexer.py</text>
+<text x="392.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">hand-written DFA</text>
+<text x="392.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">maximal munch, keyword</text>
+<text x="392.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">lookup after the ID state</text>
+<line x1="392.0" y1="416.0" x2="642.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="392.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="392.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">57 tokens</text>
+<line x1="664.0" y1="355.0" x2="702.0" y2="355.0" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="374.0" y="530.0" width="286.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="392.0" y="558.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">catches</text>
+<text x="392.0" y="582.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">invalid color '#FF57': expected</text>
+<text x="392.0" y="602.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">exactly 6 hex digits, found 4</text>
+<text x="392.0" y="634.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">recovery</text>
+<text x="392.0" y="658.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">skip the bad lexeme, keep scanning</text>
+<line x1="517.0" y1="484.0" x2="517.0" y2="526.0" stroke="#B9B3A6" stroke-width="1.2" stroke-dasharray="3 4"/>
+<rect x="708.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#2F5FD0" stroke-width="1.4"/>
+<path d="M709 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="726.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Syntax analysis</text>
+<text x="726.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">parser.py, grammar.py</text>
+<text x="726.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">table-driven LL(1)</text>
+<text x="726.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">59 productions, explicit</text>
+<text x="726.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">stack, trace recorded</text>
+<line x1="726.0" y1="416.0" x2="976.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="726.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="726.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">parse tree</text>
+<line x1="998.0" y1="355.0" x2="1036.0" y2="355.0" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="708.0" y="530.0" width="286.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="726.0" y="558.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">catches</text>
+<text x="726.0" y="582.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">expected ';' at the end of</text>
+<text x="726.0" y="602.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">the statement</text>
+<text x="726.0" y="634.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">recovery</text>
+<text x="726.0" y="658.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">insert the token, else panic to FOLLOW</text>
+<line x1="851.0" y1="484.0" x2="851.0" y2="526.0" stroke="#B9B3A6" stroke-width="1.2" stroke-dasharray="3 4"/>
+<rect x="1042.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M1043 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="1060.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">AST construction</text>
+<text x="1060.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">astbuild.py</text>
+<text x="1060.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">drops punctuation and ε</text>
+<text x="1060.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">folds X' tails left to</text>
+<text x="1060.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">right: (a - b) - c</text>
+<line x1="1060.0" y1="416.0" x2="1310.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="1060.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="1060.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">abstract syntax tree</text>
+<line x1="1332.0" y1="355.0" x2="1370.0" y2="355.0" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="1376.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#2F5FD0" stroke-width="1.4"/>
+<path d="M1377 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="1394.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Semantic analysis</text>
+<text x="1394.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">semantic.py</text>
+<text x="1394.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">symbol table, one scope</text>
+<text x="1394.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">type rules for int, color,</text>
+<text x="1394.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">point and bool</text>
+<line x1="1394.0" y1="416.0" x2="1644.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="1394.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="1394.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">typed AST, 2 symbols</text>
+<line x1="1666.0" y1="355.0" x2="1704.0" y2="355.0" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="1376.0" y="530.0" width="286.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="1394.0" y="558.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">catches</text>
+<text x="1394.0" y="582.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">'+' needs int operands, found</text>
+<text x="1394.0" y="602.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">int and color</text>
+<text x="1394.0" y="634.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">recovery</text>
+<text x="1394.0" y="658.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">type err silences follow-up checks</text>
+<line x1="1519.0" y1="484.0" x2="1519.0" y2="526.0" stroke="#B9B3A6" stroke-width="1.2" stroke-dasharray="3 4"/>
+<rect x="1710.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#2F5FD0" stroke-width="1.4"/>
+<path d="M1711 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="1728.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Intermediate code</text>
+<text x="1728.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">icg.py</text>
+<text x="1728.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">three-address code</text>
+<text x="1728.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">stored as quadruples,</text>
+<text x="1728.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">jumping code for conditions</text>
+<line x1="1728.0" y1="416.0" x2="1978.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="1728.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="1728.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">28 instructions</text>
+<line x1="2000.0" y1="355.0" x2="2038.0" y2="355.0" stroke="#6B675F" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="2044.0" y="230.0" width="286.0" height="250.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.4"/>
+<path d="M2045 231 h284 v48 h-284 z" fill="#EAE5DA"/>
+<text x="2062.0" y="260.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Runtime</text>
+<text x="2062.0" y="308.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2F5FD0" text-anchor="start" xml:space="preserve">runtime.py</text>
+<text x="2062.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">interprets the quadruples</text>
+<text x="2062.0" y="360.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">turtle pen on a canvas,</text>
+<text x="2062.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">step limit for endless loops</text>
+<line x1="2062.0" y1="416.0" x2="2312.0" y2="416.0" stroke="#B9B3A6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="2062.0" y="442.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B675F" text-anchor="start" xml:space="preserve">output</text>
+<text x="2062.0" y="464.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">6 shapes, 94 steps</text>
+<rect x="2044.0" y="530.0" width="286.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="2062.0" y="558.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start" xml:space="preserve">catches</text>
+<text x="2062.0" y="582.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">circle size must not be</text>
+<text x="2062.0" y="602.0" font-family="'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">negative (got -10)</text>
+<text x="2062.0" y="634.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D4F" text-anchor="start" xml:space="preserve">recovery</text>
+<text x="2062.0" y="658.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">stop and report the line</text>
+<line x1="2187.0" y1="484.0" x2="2187.0" y2="526.0" stroke="#B9B3A6" stroke-width="1.2" stroke-dasharray="3 4"/>
+<rect x="1343.0" y="342.0" width="18.0" height="26.0" rx="3" fill="#B4690E" stroke="#B4690E" stroke-width="1.2"/>
+<text x="1352.0" y="200.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#B4690E" text-anchor="middle" xml:space="preserve">runs only if</text>
+<text x="1352.0" y="218.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#B4690E" text-anchor="middle" xml:space="preserve">no syntax errors</text>
+<rect x="1677.0" y="342.0" width="18.0" height="26.0" rx="3" fill="#B4690E" stroke="#B4690E" stroke-width="1.2"/>
+<text x="1686.0" y="200.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#B4690E" text-anchor="middle" xml:space="preserve">runs only if</text>
+<text x="1686.0" y="218.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#B4690E" text-anchor="middle" xml:space="preserve">no errors at all</text>
+<rect x="40.0" y="720.0" width="2290.0" height="130.0" rx="10" fill="#FFFFFF" stroke="#B9B3A6" stroke-width="1.2"/>
+<text x="64.0" y="754.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Diagnostics</text>
+<text x="64.0" y="784.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">Every phase reports into one list with phase, line and column, sorted by position. The amber gates stop</text>
+<text x="64.0" y="808.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">later phases from running on damaged input: a statement repaired by syntax recovery is never type checked, so it cannot</text>
+<text x="64.0" y="832.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1F1F" text-anchor="start" xml:space="preserve">cause false semantic errors (report Section 4.4). Warnings, such as a repeat count of 0, do not block code generation.</text>
+</svg>
